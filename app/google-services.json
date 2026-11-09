@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "20146491747",
+    "project_id": "android-firebase-c3d1d",
+    "storage_bucket": "android-firebase-c3d1d.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:20146491747:android:d47eda135c3d02c151c356",
+        "android_client_info": {
+          "package_name": "com.claudia.androidfirebase"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDZPNutLu3A83IYmNyxVcCSLGanOCUEcSY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
