@@ -12,7 +12,20 @@
           "package_name": "com.claudia.androidfirebase"
         }
       },
-      "oauth_client": [],
+      "oauth_client": [
+        {
+          "client_id": "20146491747-h3pa01elgl8jfv0tuv8ev5mhmk86co19.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.claudia.androidfirebase",
+            "certificate_hash": "780145dd3ecb854a8276f3b58b200724f224e3e0"
+          }
+        },
+        {
+          "client_id": "20146491747-3o0lhvkj8ebk79f26qgk17de7ivksaen.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
       "api_key": [
         {
           "current_key": "AIzaSyDZPNutLu3A83IYmNyxVcCSLGanOCUEcSY"
@@ -20,7 +33,12 @@
       ],
       "services": {
         "appinvite_service": {
-          "other_platform_oauth_client": []
+          "other_platform_oauth_client": [
+            {
+              "client_id": "20146491747-3o0lhvkj8ebk79f26qgk17de7ivksaen.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
         }
       }
     }
