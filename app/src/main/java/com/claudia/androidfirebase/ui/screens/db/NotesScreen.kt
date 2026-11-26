@@ -1,4 +1,4 @@
-package com.claudia.androidfirebase.ui.screens.login
+package com.claudia.androidfirebase.ui.screens.db
 
 import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.Box
