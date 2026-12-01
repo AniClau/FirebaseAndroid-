@@ -3,6 +3,7 @@ plugins {
     alias(libs.plugins.kotlin.android)
     alias(libs.plugins.kotlin.compose)
     id("com.google.gms.google-services")
+    id("com.google.firebase.crashlytics")
 }
 
 android {
@@ -49,6 +50,7 @@ dependencies {
     implementation("com.google.android.gms:play-services-auth:21.6.0")
     implementation("com.google.firebase:firebase-database") // sin versión, la toma del BoM
     implementation("com.google.firebase:firebase-firestore") // sin versión, la toma del BoM
+    implementation("com.google.firebase:firebase-crashlytics") // sin versión, la toma del BoM
     implementation(libs.androidx.core.ktx)
     implementation(libs.androidx.lifecycle.runtime.ktx)
     implementation(libs.androidx.activity.compose)
